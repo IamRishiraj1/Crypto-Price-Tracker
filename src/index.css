@@ -1,0 +1,60 @@
+/* ------------------------------------------------------------------
+   Design tokens — "trading terminal" theme.
+   Ink-black surface, amber brand accent, teal/coral for gain/loss
+   (kept close to trading convention since traders read those
+   colors instantly — but tuned off pure #00ff00 / #ff0000).
+------------------------------------------------------------------ */
+:root {
+  --bg: #0b0d12;
+  --surface: #12151c;
+  --surface-hover: #171b24;
+  --border: #1f2430;
+  --text: #e8eaf0;
+  --text-muted: #757c8c;
+  --brand: #f0a202;
+  --gain: #3ddc97;
+  --loss: #ff6b6b;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+input,
+select {
+  font: inherit;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
